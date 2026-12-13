@@ -9,17 +9,7 @@ checksum = "sha256:7f0fe42ff22ecfa3a47bc4a34f5b22c4218b431a4ec0aba51c7d98299f079
 url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/604056302"
 
-[tools."aqua:openai/codex"."platforms.linux-arm64-musl"]
-checksum = "sha256:7f0fe42ff22ecfa3a47bc4a34f5b22c4218b431a4ec0aba51c7d98299f07900c"
-url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/604056302"
-
 [tools."aqua:openai/codex"."platforms.linux-x64"]
-checksum = "sha256:4fcc47ab57f52ff75363951a8761146cd10c8288bd86fed45487dbb204a16b71"
-url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/604048102"
-
-[tools."aqua:openai/codex"."platforms.linux-x64-musl"]
 checksum = "sha256:4fcc47ab57f52ff75363951a8761146cd10c8288bd86fed45487dbb204a16b71"
 url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/604048102"
@@ -28,16 +18,6 @@ url_api = "https://api.github.com/repos/openai/codex/releases/assets/604048102"
 checksum = "sha256:007df41b607dbbc8d204b9746ce7fed2d4ce6c813f44c32ceee54175ca796525"
 url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/604060802"
-
-[tools."aqua:openai/codex"."platforms.macos-x64"]
-checksum = "sha256:4d50514b2d8acd81ca8cfee55b667b3dc4f7681b65bf3299ff06b11a064f8861"
-url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/604052366"
-
-[tools."aqua:openai/codex"."platforms.windows-x64"]
-checksum = "sha256:7f7fbbc8d6fd4ea2f3b13855ef47ea59663ba7e61fb2e9821df37163b8030891"
-url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/openai/codex/releases/assets/604049911"
 
 [[tools."github:anthropics/claude-code"]]
 version = "2.1.341"
@@ -49,40 +29,16 @@ url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/clau
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634956"
 provenance = "github-attestations"
 
-[tools."github:anthropics/claude-code"."platforms.linux-arm64-musl"]
-checksum = "sha256:8a80a5d7cdebba39ff5999dc269175bffcb835716801a687c92bffcff62aae88"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634955"
-provenance = "github-attestations"
-
 [tools."github:anthropics/claude-code"."platforms.linux-x64"]
 checksum = "sha256:524fc7cbeff59b7a862634f3aabe953f3597c8c381fab92e1ffaf06e149c483f"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856635621"
 provenance = "github-attestations"
 
-[tools."github:anthropics/claude-code"."platforms.linux-x64-musl"]
-checksum = "sha256:ab84488dc4bda1f3775b74abc507f51dde8b6bfec70d286afe91a0a95a42f72b"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634950"
-provenance = "github-attestations"
-
 [tools."github:anthropics/claude-code"."platforms.macos-arm64"]
 checksum = "sha256:9a5058c7230d88e2fcfa19626412f52a3b678d59d8fbeff67a7b0984739544ee"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-arm64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634957"
-provenance = "github-attestations"
-
-[tools."github:anthropics/claude-code"."platforms.macos-x64"]
-checksum = "sha256:1765e36a90c770114ea359c1f1a3a90e6796ffe57e00b11653494c3e6393b8ac"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634961"
-provenance = "github-attestations"
-
-[tools."github:anthropics/claude-code"."platforms.windows-x64"]
-checksum = "sha256:0d3ac5f85b927077275390782d02f9b4e79590a6523e6d85d0386add76fbe652"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856635660"
 provenance = "github-attestations"
 
 [[tools."github:bitwise-media-group/evolve"]]
@@ -95,19 +51,7 @@ url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/ev
 url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750488"
 provenance = "github-attestations"
 
-[tools."github:bitwise-media-group/evolve"."platforms.linux-arm64-musl"]
-checksum = "sha256:0eadcdf9f07d8889237ad7bc71be57f924afe64c26830508f267d631b7d89e6e"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750488"
-provenance = "github-attestations"
-
 [tools."github:bitwise-media-group/evolve"."platforms.linux-x64"]
-checksum = "sha256:7fccbb5f3fae2f5d71515c67bb6fbf371cc40e91fbe20d0764cf7da66f7041dd"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750481"
-provenance = "github-attestations"
-
-[tools."github:bitwise-media-group/evolve"."platforms.linux-x64-musl"]
 checksum = "sha256:7fccbb5f3fae2f5d71515c67bb6fbf371cc40e91fbe20d0764cf7da66f7041dd"
 url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750481"
@@ -117,18 +61,6 @@ provenance = "github-attestations"
 checksum = "sha256:f90789a5c6b833a26ac0e7442dd1388b27b33e134927fb7a2604b86a4f16dcea"
 url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750548"
-provenance = "github-attestations"
-
-[tools."github:bitwise-media-group/evolve"."platforms.macos-x64"]
-checksum = "sha256:eb5fe7d4f65a96ddd12f832a6efae692eeb459b866d72f36d979c504fd7d383c"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750490"
-provenance = "github-attestations"
-
-[tools."github:bitwise-media-group/evolve"."platforms.windows-x64"]
-checksum = "sha256:0a1504f89d1b8d749d0dc499e5e71cfae42f8ab682a08a2ff8275ef3b712b288"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_windows_amd64.zip"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750558"
 provenance = "github-attestations"
 
 [[tools."npm:@google/gemini-cli"]]
