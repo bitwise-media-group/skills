@@ -42,25 +42,25 @@ url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/8
 provenance = "github-attestations"
 
 [[tools."github:bitwise-media-group/evolve"]]
-version = "0.8.6"
+version = "0.8.7"
 backend = "github:bitwise-media-group/evolve"
 
 [tools."github:bitwise-media-group/evolve"."platforms.linux-arm64"]
-checksum = "sha256:0eadcdf9f07d8889237ad7bc71be57f924afe64c26830508f267d631b7d89e6e"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750488"
+checksum = "sha256:215c10a16c3b78002f08c005373f67450b8d4e9d2a91163cf06cd5084f4c3adc"
+url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.7/evolve_0.8.7_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/885363976"
 provenance = "github-attestations"
 
 [tools."github:bitwise-media-group/evolve"."platforms.linux-x64"]
-checksum = "sha256:7fccbb5f3fae2f5d71515c67bb6fbf371cc40e91fbe20d0764cf7da66f7041dd"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750481"
+checksum = "sha256:0c2d064f830d65439bac34a495a75ede074d6b5a44c222b1b9d46bda5f50a590"
+url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.7/evolve_0.8.7_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/885363973"
 provenance = "github-attestations"
 
 [tools."github:bitwise-media-group/evolve"."platforms.macos-arm64"]
-checksum = "sha256:f90789a5c6b833a26ac0e7442dd1388b27b33e134927fb7a2604b86a4f16dcea"
-url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.6/evolve_0.8.6_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/754750548"
+checksum = "sha256:35bc2cc8abee05239380306e61117ec667f7593ceb3cd1b76d8135c7ef608314"
+url = "https://github.com/bitwise-media-group/evolve/releases/download/v0.8.7/evolve_0.8.7_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/assets/885363975"
 provenance = "github-attestations"
 
 [[tools."npm:@google/gemini-cli"]]
