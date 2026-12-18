@@ -54,10 +54,10 @@ jobs:
       - name: Install evolve, the agent CLIs and the grading tools
         uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
-          version: v2026.12.8
+          version: v2026.12.9
           # sha256 of the linux-x64 mise binary for the version above, from the release's
           # SHASUMS256.txt -- the action verifies the extracted binary, not the archive
-          sha256: c2857f0ac537563ddd883127d8f7f8278d9cce7bf3705559eb4bf19ff7116b1d
+          sha256: 36e459756b4bbd30597f8218d87accd675a1ce41fc3494d9e7bb751966cf0d03
           install_args: >-
             github:bitwise-media-group/evolve
             github:anthropics/claude-code
