@@ -64,5 +64,5 @@ url_api = "https://api.github.com/repos/bitwise-media-group/evolve/releases/asse
 provenance = "github-attestations"
 
 [[tools."npm:@google/gemini-cli"]]
-version = "0.74.0"
+version = "0.74.1"
 backend = "npm:@google/gemini-cli"
