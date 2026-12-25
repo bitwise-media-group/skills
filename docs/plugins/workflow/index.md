@@ -11,7 +11,7 @@ description: "Developer-workflow commands and skills — sandbox-safe Convention
 <p class="bw-skillhead__desc">Developer-workflow commands and skills — sandbox-safe Conventional commits with a commit.sh handoff, immutable code-scanning triage reports with SHA-pinned permalinks, generation of evolve evaluation suites (triggers + behavioral evals) for agent skills, adoption of the shared mise toolchain, and bootstrapping new repositories with the org&#x27;s toolchain and reusable workflows.</p>
 <div class="bw-skillhead__meta">
 <span class="bw-badge">v1.0.0</span><!-- x-release-please-version -->
-<span class="bw-skillhead__count">5 skills</span>
+<span class="bw-skillhead__count">6 skills</span>
 <a href="https://github.com/bitwise-media-group/skills/tree/main/plugins/workflow">Browse <code>plugins/workflow/</code> on GitHub</a>
 </div>
 </div>
@@ -47,6 +47,7 @@ See [Install](../../install.md) for scopes and options.
 | --- | --- |
 | [`workflow-commit`](workflow-commit/index.md) | Commit changes the way a sandboxed agent must. |
 | [`workflow-new-repository`](workflow-new-repository/index.md) | Bootstrap a new bitwise-media-group repository for a given archetype (go, node, python, swift, terraform, or common-only Markdown/YAML). |
+| [`workflow-renovate-sweep`](workflow-renovate-sweep/index.md) | Sweep every open Renovate pull request across a GitHub organization's repositories. |
 | [`workflow-security-report`](workflow-security-report/index.md) | Triage a GitHub code-scanning (CodeQL) finding and produce an immutable Markdown triage report plus an index row, recommending remediation or dismissal, with a permalink pinned to the finding's commit SHA for every code reference so the report stays valid after the code moves. |
 | [`workflow-skill-evals`](workflow-skill-evals/index.md) | Write the evolve evaluation suite for an agent skill: its triggers (triggers.json — Tier 1 activation tests) and behavioral evals (evals.json — Tier 2 task tests), under evals/<skill>/. |
 | [`workflow-toolchain`](workflow-toolchain/index.md) | Set up, adopt, or update the bitwise-media-group/toolchain shared mise task library in a repository. |
@@ -59,6 +60,7 @@ Claude Code slash commands — thin entry points to the skills above.
 | --- | --- |
 | `/workflow:commit` | Commit the current changes following the workflow-commit skill — Conventional Commit messages with a worktree-aware commit.sh signing handoff. |
 | `/workflow:new-repository` | Bootstrap a new repository following the workflow-new-repository skill — the shared mise toolchain, the language scaffold for an archetype, and the SHA-pinned reusable GitHub workflow callers. |
+| `/workflow:renovate-sweep` | Sweep open Renovate PRs across an organization — approve green ones, apply per-run migrations, fix failing ones with GitHub-signed commits, approve pushed PRs with an admin account, and write an HTML report. |
 | `/workflow:security-report` | Triage a GitHub code-scanning (CodeQL) finding and write an immutable SHA-pinned report plus index entry, recommending remediation or dismissal. |
 
 ## Evaluation

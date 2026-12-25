@@ -1,0 +1,13 @@
+{
+ "org": "acme",
+ "date": "2027-01-04",
+ "inventory_total": 6,
+ "prs": [
+  {"pr": "api#11", "title": "update dependency go to v1.27.5", "outcome": "approved", "approved_by": "octo-dev", "merged": true, "note": "All checks passing; approved as-is."},
+  {"pr": "web#12", "title": "update acme/github-workflows action to v9", "outcome": "approved", "approved_by": "admin-acme", "merged": true, "note": "Deleted merge-notice.yaml (commit 9a1b2c3); linked issue #40, now closed."},
+  {"pr": "svc#16", "title": "lock file maintenance", "outcome": "approved", "approved_by": "admin-acme", "merged": false, "note": "habluetooth 10 broke test setup; added constraint habluetooth<10 (commit 7d8e9f0)."},
+  {"pr": "infra#13", "title": "update google-github-actions/auth digest", "outcome": "not-approved", "reason": "renovate/stability-days still pending"},
+  {"pr": "charts#14", "title": "update cloudnative-pg chart to v0.30.0", "outcome": "not-approved", "reason": "user decision: 0.30.0 is outside versionConstraint >=0.29.2 <0.30.0"},
+  {"pr": "legacy-cli#15", "title": "update module golang.org/x/term to v0.49.0", "outcome": "not-approved", "reason": "repository is archived, so the PR is locked"}
+ ]
+}

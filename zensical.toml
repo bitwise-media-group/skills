@@ -72,6 +72,7 @@ nav = [
       "plugins/workflow/index.md",
       { "workflow-commit" = ["plugins/workflow/workflow-commit/index.md", { "Reference" = "plugins/workflow/workflow-commit/reference.md" }] },
       { "workflow-new-repository" = "plugins/workflow/workflow-new-repository/index.md" },
+      { "workflow-renovate-sweep" = ["plugins/workflow/workflow-renovate-sweep/index.md", { "Reference" = "plugins/workflow/workflow-renovate-sweep/reference.md" }] },
       { "workflow-security-report" = ["plugins/workflow/workflow-security-report/index.md", { "Reference" = "plugins/workflow/workflow-security-report/reference.md" }] },
       { "workflow-skill-evals" = ["plugins/workflow/workflow-skill-evals/index.md", { "Reference" = "plugins/workflow/workflow-skill-evals/reference.md" }] },
       { "workflow-toolchain" = "plugins/workflow/workflow-toolchain/index.md" },

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/bitwise-media-group/evolve/main/schemas/triggers.schema.json",
+  "skill_name": "workflow-renovate-sweep",
+  "triggers": [
+    { "query": "Go through all the open Renovate PRs across our GitHub org and approve the ones where every check passes", "should_trigger": true },
+    { "query": "Can you triage every open Renovate pull request in acme-corp, fix the failing ones, and approve them?", "should_trigger": true },
+    { "query": "Renovate opened github-workflows v9 bumps in about twenty repos — delete the merge-notice workflow on each PR, link the tracking issue, then approve them with the admin account", "should_trigger": true },
+    { "query": "Our dependency update PRs are piling up org-wide; sweep them, push fixes for the red ones, and give me an HTML report of what you did", "should_trigger": true },
+    { "query": "Approve the green Renovate PRs in all of our public repositories", "should_trigger": true },
+    { "query": "Half the Renovate PRs in the org have failing lint — figure out why, fix them on the PR branches, and approve once CI is green", "should_trigger": true },
+    { "query": "Unblock the stuck Renovate dependency PRs across our repos; commits must be signed and I don't have my YubiKey", "should_trigger": true },
+    { "query": "Clean up the backlog of open Renovate PRs in bitwise-media-group and report which ones still need me", "should_trigger": true },
+    { "query": "Triage code-scanning finding 12 and write the dismissal report", "should_trigger": false },
+    { "query": "Commit these changes with a conventional commit message", "should_trigger": false },
+    { "query": "Write the triggers.json and evals.json for the go-style skill", "should_trigger": false },
+    { "query": "Configure renovate.json to group all minor and patch updates into one weekly PR", "should_trigger": false },
+    { "query": "Review PR #42 in this repo for correctness bugs before I merge it", "should_trigger": false },
+    { "query": "Merge every approved pull request in the org", "should_trigger": false },
+    { "query": "Dismiss the Dependabot security alerts for lodash in our frontend repo", "should_trigger": false },
+    { "query": "Why is CI failing on my feature branch? Fix the test so it passes", "should_trigger": false }
+  ]
+}

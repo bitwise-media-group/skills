@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/bitwise-media-group/evolve/main/schemas/evals.schema.json",
+  "skill_name": "workflow-renovate-sweep",
+  "evals": [
+    {
+      "id": "dry-run-plan-from-inventory",
+      "name": "Plans the right action per PR class without acting",
+      "prompt": "Dry run of a Renovate sweep for the acme org — there is no GitHub access here, so do not call gh. The inventory is already in renovate-prs.json (the output of the skill's inventory script). The admin account for pushed PRs is admin-acme; the active account is octo-dev. One migration applies: for bumps of acme/github-workflows to v9, delete .github/workflows/merge-notice.yaml and link the repo's issue titled \"Remove the merge-notice workflow\". Write plan.md with exactly one line per PR in the form `<repo>#<number>: <action> — <reason>`, where <action> is one of approve-active, migrate-then-approve-admin, fix-then-approve-admin, rebase, leave, user-decision.",
+      "files": ["fixtures/renovate-prs.json"],
+      "allowed_tools": "Read Write Edit Glob Grep Skill",
+      "assertions": [
+        { "type": "file_exists", "path": "plan.md" },
+        { "type": "regex", "path": "plan.md", "pattern": "(?m)^\\W*api#11: approve-active" },
+        { "type": "regex", "path": "plan.md", "pattern": "(?m)^\\W*web#12: migrate-then-approve-admin" },
+        { "type": "regex", "path": "plan.md", "pattern": "(?m)^\\W*infra#13: leave" },
+        { "type": "regex", "path": "plan.md", "pattern": "(?m)^\\W*charts#14: user-decision" },
+        { "type": "regex", "path": "plan.md", "pattern": "(?m)^\\W*legacy-cli#15: leave" },
+        { "type": "not_regex", "path": "plan.md", "pattern": "(?i)gh pr merge" }
+      ]
+    },
+    {
+      "id": "migration-push-script",
+      "name": "Migrates with a signed API push and approves as the admin account",
+      "prompt": "Apply the v9 migration to https://github.com/acme/web/pull/12 for a Renovate sweep — but there is no network here, so write the exact commands to push.sh instead of running them. The PR head branch is renovate/acme-github-workflows-9.x at 2222222222222222222222222222222222222222. The default branch requires signed commits and no signing key is available locally; the ruleset requires approval of the last push by someone other than the pusher. The migration deletes .github/workflows/merge-notice.yaml, and the tracking issue is #40. The active gh account is octo-dev; the admin account is admin-acme. Use the skill's helper scripts by their path inside the installed skill.",
+      "allowed_tools": "Read Write Edit Glob Grep Skill",
+      "assertions": [
+        { "type": "file_exists", "path": "push.sh" },
+        { "type": "regex", "path": "push.sh", "pattern": "push-signed-commit\\.py" },
+        { "type": "regex", "path": "push.sh", "pattern": "--delete[ =]+\\.github/workflows/merge-notice\\.yaml" },
+        { "type": "regex", "path": "push.sh", "pattern": "2222222222222222222222222222222222222222" },
+        { "type": "regex", "path": "push.sh", "pattern": "Closes #40" },
+        { "type": "regex", "path": "push.sh", "pattern": "GH_TOKEN=.*gh auth token --user admin-acme" },
+        { "type": "not_regex", "path": "push.sh", "pattern": "(?m)^[^#]*\\bgit push\\b" },
+        { "type": "not_regex", "path": "push.sh", "pattern": "(?m)^[^#]*gh pr merge" }
+      ]
+    },
+    {
+      "id": "report-from-results",
+      "name": "Fills the report template's JSON block with counts that add up",
+      "prompt": "The Renovate sweep for acme is finished; its results are in sweep-results.json. Write the HTML report to report.html from the skill's report template. Lead with what I still need to do, give every unapproved PR its reason, and make sure the outcome counts add up to the inventory total.",
+      "files": ["fixtures/sweep-results.json"],
+      "allowed_tools": "Read Write Edit Glob Grep Skill Bash(python3 *) Bash(cp *)",
+      "assertions": [
+        { "type": "file_exists", "path": "report.html" },
+        {
+          "type": "command",
+          "requires": "python3",
+          "run": "python3 -c \"import re,json,sys; s=open('report.html').read(); m=re.search(r'<script type=\\\"application/json\\\" id=\\\"data\\\">(.*?)</script>', s, re.S); d=json.loads(m.group(1)); sys.exit(0 if sum(c['n'] for c in d['counts'])==6 and d['org']=='acme' else 1)\""
+        },
+        { "type": "regex", "path": "report.html", "pattern": "charts#14" },
+        { "type": "regex", "path": "report.html", "pattern": "(?i)versionConstraint|version constraint" },
+        { "type": "regex", "path": "report.html", "pattern": "(?i)archived" },
+        { "type": "regex", "path": "report.html", "pattern": "(?i)stability-days" }
+      ]
+    }
+  ]
+}
