@@ -20,25 +20,25 @@ url = "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-pac
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/604060802"
 
 [[tools."github:anthropics/claude-code"]]
-version = "2.1.354"
+version = "2.1.355"
 backend = "github:anthropics/claude-code"
 
 [tools."github:anthropics/claude-code"."platforms.linux-arm64"]
-checksum = "sha256:1695dd17e50701eb2d6f4c26c0275b937157d2f3f0367d2851a73e05b936742e"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917140847"
+checksum = "sha256:30b57a42b3638dd85bbc3e5caf746c776d1715d93cb09709133b2568c5429812"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919730621"
 provenance = "github-attestations"
 
 [tools."github:anthropics/claude-code"."platforms.linux-x64"]
-checksum = "sha256:cb7b59a920a550d04aae0d30a42584387b2f165ceb8443142467417b376045ec"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917141710"
+checksum = "sha256:28a52560aed47003ea0dc7a29b84fb920246950c81c137b48a7833e82c07834a"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919731456"
 provenance = "github-attestations"
 
 [tools."github:anthropics/claude-code"."platforms.macos-arm64"]
-checksum = "sha256:7898dccb2ed6048fa1b19dda86ade112aa1d39634ec89a5011e0ff6e928706a0"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917137746"
+checksum = "sha256:11e3e3d1da771ebfce8413f90425a4f8d5b10ee0ab28222467362efcd899b6c8"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919729242"
 provenance = "github-attestations"
 
 [[tools."github:bitwise-media-group/evolve"]]
