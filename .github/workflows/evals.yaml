@@ -52,7 +52,7 @@ jobs:
       # and node (gemini's runtime) plus terraform + tflint (deterministic grading)
       # from the toolchain. Same mise as github-workflows v7.0.0's ci job.
       - name: Install evolve, the agent CLIs and the grading tools
-        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
         with:
           version: v2026.12.19
           # sha256 of the linux-x64 mise binary for the version above, from the release's
