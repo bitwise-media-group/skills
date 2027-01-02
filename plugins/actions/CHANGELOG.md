@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/bitwise-media-group/skills/compare/actions--v1.1.0...actions--v1.1.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v9.0.1 ([#354](https://github.com/bitwise-media-group/skills/issues/354)) ([5da8af0](https://github.com/bitwise-media-group/skills/commit/5da8af0eef06d51637421ca46145aebe91add3b5))
+
 ## [1.1.0](https://github.com/bitwise-media-group/skills/compare/actions--v1.0.0...actions--v1.1.0) (2026-12-25)
 
 
